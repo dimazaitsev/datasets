@@ -1,6 +1,6 @@
 # Datasets of Dmitry Zaitsev
 
-I. `ConcMulBenchmarkGreedySem_h_files.tar.` - Concurrent Multiplications Benchmark for kPVZ machine that runs on greedy System V semaphores with wait-for-all semantics
+I. `ConcMulBenchmarkGreedySem_h_files.tar.xz` - Concurrent Multiplications Benchmark for kPVZ machine that runs on greedy System V semaphores with wait-for-all semantics
 
 - File type: C file header .h
 - Number of files: 65
